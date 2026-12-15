@@ -1,7 +1,7 @@
 # Nhóm 8 
 # Thành viên
 -Nguyễn Huy Hoàng
--Long
+-Hà Duy Long
 -Nittakone
 -Sayfa
 # Phân công nhiệm vụ
