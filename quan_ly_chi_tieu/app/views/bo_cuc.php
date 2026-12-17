@@ -10,7 +10,7 @@
 
     <!-- e() chuyển đổi ký tự đặc biệt rồi đưa tiêu đề trang vào thẻ title -->
     <!-- <?= $title ?> là cú pháp rút gọn của <?php echo $title; ?> -->
-    <title><?= e($title) ?> · BAITAPLONGIUAKY</title>
+    <title><?= e($title) ?> · QUẢN LÝ CHI TIÊU</title>
 
     <!-- Nạp file CSS để định dạng giao diện -->
     <link rel="stylesheet" href="public/assets/style.css">
@@ -34,7 +34,7 @@
 
             <!-- Tên ứng dụng và mô tả ngắn -->
             <span class="brand-copy">
-                <b>BAITAPLONGIUAKY</b>
+                <b>QUẢN LÝ CHI TIÊU</b>
                 <small>Quản lý tài chính cá nhân</small>
             </span>
         </a>
