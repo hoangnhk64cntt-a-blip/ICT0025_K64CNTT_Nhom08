@@ -304,7 +304,9 @@
                 </div>
 
                 <div class="gl-card-foot">
-                    <button type="button" class="gl-quick-btn" onclick="openQuickSaveModal(<?= $g['id'] ?>, <?= json_encode($g['name'], JSON_UNESCAPED_UNICODE) ?>)">
+                    <button type="button" class="gl-quick-btn"
+                            data-id="<?= (int)$g['id'] ?>"
+                            data-name="<?= e($g['name']) ?>">
                         ＋ Nạp thêm
                     </button>
                     <span id="goal-pct-<?= $g['id'] ?>"><?= $pct ?>%</span>
