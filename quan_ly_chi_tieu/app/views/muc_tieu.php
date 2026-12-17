@@ -416,7 +416,11 @@ function showToast(msg, isError = false) {
     t.style.display = 'block';
     setTimeout(() => { t.style.display = 'none'; }, 3200);
 }
-
+document.querySelectorAll('.gl-quick-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        openQuickSaveModal(btn.dataset.id, btn.dataset.name);
+    });
+});
 function openQuickSaveModal(id, name) {
     document.getElementById('qsGoalId').value = id;
     document.getElementById('qsGoalName').value = name;
