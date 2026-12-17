@@ -3,13 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Đăng ký · BAITAPLONGIUAKY</title>
+    <title>Đăng ký · QUẢN LÝ CHI TIÊU</title>
     <link rel="stylesheet" href="public/assets/style.css">
 </head>
 <body class="auth-body">
     <div class="auth-brand">
         <img src="public/assets/wallet-mark.png" alt="Logo BAITAPLONGIUAKY" class="auth-brand-mark">
-        <h1>BAITAPLONGIUAKY</h1>
+        <h1>QUẢN LÝ CHI TIÊU</h1>
         <p>Bắt đầu hành trình quản lý tài chính thông minh.</p>
     </div>
 
