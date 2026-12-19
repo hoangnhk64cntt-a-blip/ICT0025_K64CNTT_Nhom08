@@ -3,13 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Đăng nhập · QUẢN LÝ CHI TIÊU</title>
+    <title>Đăng nhập · Quản lý chi tiêu cá nhân</title>
     <link rel="stylesheet" href="public/assets/style.css">
 </head>
 <body class="auth-body">
     <div class="auth-brand">
-        <img src="public/assets/wallet-mark.png" alt="Logo BAITAPLONGIUAKY" class="auth-brand-mark">
-        <h1>QUẢN LÝ CHI TIÊU</h1>
+        <img src="public/assets/wallet-mark.png" alt="Logo Quản lý chi tiêu cá nhân" class="auth-brand-mark">
+        <h1>Quản lý chi tiêu cá nhân</h1>
         <p>Kiểm soát thu nhập · Làm chủ chi tiêu · Chạm tới mục tiêu</p>
     </div>
 

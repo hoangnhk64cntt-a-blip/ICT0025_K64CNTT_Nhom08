@@ -34,8 +34,8 @@
 <div class="dashboard-grid">
     <section class="panel flow-panel">
         <div class="panel-head">
-            <div><h3>Thu nhập và chi tiêu</h3><p>Biểu đồ biến động thu nhập, chi tiêu theo thời gian</p></div>
-            <span class="panel-period">6 tháng gần đây</span>
+            <div><h3>Thu nhập và chi tiêu theo ngày</h3><p>Biến động thu chi từng ngày trong tháng <?= date('m/Y', strtotime($month . '-01')) ?></p></div>
+            <span class="panel-period">Theo từng ngày</span>
         </div>
         <div class="chart-area"><canvas id="flowChart"></canvas></div>
     </section>

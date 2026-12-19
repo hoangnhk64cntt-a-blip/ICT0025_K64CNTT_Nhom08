@@ -10,7 +10,7 @@
 
     <!-- e() chuyển đổi ký tự đặc biệt rồi đưa tiêu đề trang vào thẻ title -->
     <!-- <?= $title ?> là cú pháp rút gọn của <?php echo $title; ?> -->
-    <title><?= e($title) ?> · QUẢN LÝ CHI TIÊU</title>
+    <title><?= e($title) ?> · Quản lý chi tiêu cá nhân</title>
 
     <!-- Nạp file CSS để định dạng giao diện -->
     <link rel="stylesheet" href="public/assets/style.css">
@@ -34,7 +34,7 @@
 
             <!-- Tên ứng dụng và mô tả ngắn -->
             <span class="brand-copy">
-                <b>QUẢN LÝ CHI TIÊU</b>
+                <b>Quản lý chi tiêu<br>cá nhân</b>
                 <small>Quản lý tài chính cá nhân</small>
             </span>
         </a>
@@ -158,7 +158,7 @@
         </section>
 
         <!-- Chân trang: date('Y') lấy năm hiện tại -->
-        <footer>© <?= date('Y') ?> BAITAPLONGIUAKY · Quản lý tài chính cá nhân thông minh</footer>
+        <footer>© <?= date('Y') ?> Quản lý chi tiêu cá nhân · Quản lý tài chính cá nhân thông minh</footer>
     </main>
 </div>
 

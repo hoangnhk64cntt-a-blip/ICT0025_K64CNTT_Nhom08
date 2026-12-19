@@ -595,3 +595,80 @@ body.app-body{background:var(--cream);color:var(--ink);font-size:14px}
   .account-group { margin-top: 8px !important; }
   .sidebar > .logout { margin-top: 12px !important; }
 }
+
+/* Tên ứng dụng không bị cắt; bố cục tự cân theo kích thước màn hình */
+@media (min-width: 851px) {
+  .sidebar {
+    width: 280px;
+  }
+  .main {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+  }
+  .sidebar .brand {
+    gap: 10px;
+  }
+  .sidebar .brand-mark {
+    width: 68px;
+    height: 68px;
+    flex-basis: 68px;
+  }
+  .sidebar .brand-copy {
+    min-width: 0;
+  }
+  .sidebar .brand-copy b,
+  .sidebar .brand-copy small {
+    white-space: normal;
+  }
+  .sidebar .brand-copy b {
+    max-width: 172px;
+    font-size: 17px;
+    line-height: 1.25;
+  }
+  .sidebar .brand-copy small {
+    max-width: 172px;
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 851px) and (max-width: 1050px) {
+  .sidebar {
+    width: 250px;
+  }
+  .main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+  }
+  .sidebar .brand-mark {
+    width: 60px;
+    height: 60px;
+    flex-basis: 60px;
+  }
+  .sidebar .brand-copy b {
+    max-width: 145px;
+    font-size: 15px;
+  }
+  .sidebar .brand-copy small {
+    max-width: 145px;
+  }
+  .main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* Tên thương hiệu luôn hiển thị đủ, kể cả cửa sổ trình duyệt hẹp */
+.sidebar .brand-copy b,
+.sidebar .brand-copy small {
+  white-space: normal !important;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.sidebar .brand-copy b {
+  display: block;
+  max-width: 175px;
+  text-transform: none;
+}
+.sidebar .brand-copy b br {
+  display: block;
+}
